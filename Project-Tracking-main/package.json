@@ -1,0 +1,26 @@
+{
+  "name": "nature-tek-solar-pms",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nature Tek Solar – Project Tracking & Management System",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:frontend": "pnpm --filter @nature-tek/web dev",
+    "dev:backend": "pnpm --filter @nature-tek/api dev",
+    "build": "turbo run build",
+    "build:frontend": "pnpm --filter @nature-tek/web build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "db:seed": "pnpm --filter @nature-tek/api seed",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "devDependencies": {
+    "turbo": "^2.9.16"
+  }
+}
